@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Customer delivery and milestone workspace powered by PostgreSQL, Drizzle ORM, and Firebase Authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
